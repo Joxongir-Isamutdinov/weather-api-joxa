@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    background: #1a161f;
+}
+
+#bgVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    filter: brightness(0.5) contrast(1.2);
+    transition: opacity 0.8s ease-in-out;
+}
+
+.card {
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 50px 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+h1 {
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+.search-box {
+    display: flex;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 5px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(211, 160, 84, 0.3);
+}
+
+input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 12px 15px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+button {
+    background: #d1a054;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #1a161f;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(209, 160, 84, 0.3);
+}
+
+button:hover {
+    background-color: #f3c178;
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(209, 160, 84, 0.5);
+}
+
+#location {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+#icon {
+    width: 100px;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3)); 
+    animation: float 3s ease-in-out infinite;
+}
+
+.temp {
+    font-size: 4.5rem;
+    font-weight: 200;
+    margin: 5px 0;
+    color: #d1a054;
+}
+
+#description {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    opacity: 0.9;
+    color: #eee;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
